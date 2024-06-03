@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 Welcome to the my-1st-repo wiki!  
 This is the bit where I give a small overview of our project
 
