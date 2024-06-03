@@ -7,7 +7,7 @@ _An image that saves me a thousand words_
 
 Contents of this wiki:
 
-1. Architecture  
+1. [Architecture](https://github.com/kittens4lunch/my-1st-repo/wiki/Architecture#overview)  
 2. Development  
   2.1 Standards  
   2.2 Tooling  
